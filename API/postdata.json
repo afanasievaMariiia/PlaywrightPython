@@ -1,0 +1,11 @@
+{
+    "firstname" : "Soumya",
+    "lastname" : "Fun",
+    "totalprice" : 111,
+    "depositpaid" : true,
+    "bookingdates" : {
+        "checkin" : "2018-01-01",
+        "checkout" : "2026-03-19"
+    },
+    "additionalneeds" : "Champagne"
+}

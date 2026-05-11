@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+
+# macOS
+.DS_Store
+
+# Pytest / Playwright
+.pytest_cache/
+test-results/
+playwright-report/
+reports/
+Logs/
+*.log
+
+# Allure
+allure-results/
+allure-report/
+
+# Secrets / auth
+*.env
+auth.json

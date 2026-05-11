@@ -1,0 +1,11 @@
+{
+    "firstname": "Mary",
+    "lastname": "Jackson",
+    "totalprice": 444,
+    "depositpaid": true,
+    "bookingdates": {
+        "checkin": "2017-01-08",
+        "checkout": "2024-07-24"
+    },
+    "additionalneeds": "Breakfast"
+}no
