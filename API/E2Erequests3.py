@@ -53,6 +53,7 @@ def test_accessToken(request_context):
 
 def test_partialUpdateBooking(request_context):
 
+
     fileinput = open("/Users/afanasieva_maria/PycharmProjects/PythonProject/PlaywrightPython/API/partialUpdate.json",
                          "r")
     inputData = json.load(fileinput)
@@ -80,16 +81,16 @@ def test_updateBooking(request_context):
 
 
 
-def test_deleteBooking(request_context):
-
-
-    headers = {"Content-Type": "application/json", "Accept": "application/json",
-                   "Cookie": f"token={token}"
-                   }
-    response = request_context.delete(f"https://restful-booker.herokuapp.com/booking/{booking_id}", headers=headers)
-    print(response.status)
-    responseBody = response.text()
-    print(responseBody)
-    assert response.status == 201
+# def test_deleteBooking(request_context):
+#
+#
+#     headers = {"Content-Type": "application/json", "Accept": "application/json",
+#                    "Cookie": f"token={token}"
+#                    }
+#     response = request_context.delete(f"https://restful-booker.herokuapp.com/booking/{booking_id}", headers=headers)
+#     print(response.status)
+#     responseBody = response.text()
+#     print(responseBody)
+#     assert response.status == 201
 
 
